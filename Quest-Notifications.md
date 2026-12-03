@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/quest-notifications/>
+
 # Quest notifications
 
 When a quest becomes available to you, a small **Quest Unlocked** card slides in at the top-left

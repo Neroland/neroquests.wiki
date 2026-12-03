@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/>
+
 # NeroQuests Wiki
 
 Player- and contributor-facing documentation for **NeroQuests**, part of the Neroland

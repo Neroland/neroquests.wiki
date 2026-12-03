@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/rewards/>
+
 # Rewards
 
 What a quest pays out when it completes. A quest's `rewards` list holds zero or more entries of the

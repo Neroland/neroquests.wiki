@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/quest-book/>
+
 # Quest Book
 
 The **Quest Book** is how you read your quests: which chapters exist, how the quests in each chapter

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/telemetry/>
+
 # Telemetry (anonymous crash reporting)
 
 NeroQuests sends **anonymous crash reports** so bugs get fixed without anyone having to

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/shipping-a-quest-pack/>
+
 # Shipping a quest pack
 
 Your mod can bring its own quests to the NeroQuests quest book with **data files only**. When

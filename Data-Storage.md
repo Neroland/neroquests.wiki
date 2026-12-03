@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/data-storage/>
+
 # Data storage (quest progress)
 
 Quest *definitions* come from datapacks (see [Quest format](Quest-Format.md)). Quest

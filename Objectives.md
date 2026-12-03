@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/objectives/>
+
 # Objectives
 
 An objective is one box to tick inside a quest. A quest completes when **all** of its objectives

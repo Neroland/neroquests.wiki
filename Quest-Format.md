@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/quest-format/>
+
 # Quest format (datapack JSON)
 
 This page is **the contract** quest packs are written against: every field of a quest and a chapter,

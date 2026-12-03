@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/sync/>
+
 # Server → client sync
 
 NeroQuests is **server-authoritative**. The server owns every quest decision — what counts, what

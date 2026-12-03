@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/commands/>
+
 # Commands
 
 NeroQuests ships one command tree, `/neroquests`, mostly for server operators. Everything under it

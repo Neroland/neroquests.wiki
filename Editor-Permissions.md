@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/editor-permissions/>
+
 # Editor permissions (server admins)
 
 Players can make their own quests in game: custom chapters and quests that live in the world save,

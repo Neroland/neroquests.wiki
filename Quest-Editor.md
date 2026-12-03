@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/quest-editor/>
+
 # Quest editor (players)
 
 Make your own quests in the quest book: name a quest, pick what has to be done, choose a reward. Your

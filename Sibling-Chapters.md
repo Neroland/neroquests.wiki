@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/sibling-chapters/>
+
 # Sibling chapters
 
 Other Neroland mods ship their own chapter of quests inside their jar, as plain data files. NeroQuests

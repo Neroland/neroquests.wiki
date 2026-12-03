@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/link-module/>
+
 # Link module (companion app)
 
 NeroQuests can show your quest progress in a **Neroland companion app**. It does that through

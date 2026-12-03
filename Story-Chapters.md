@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroquests/story-chapters/>
+
 # Story chapters
 
 NeroQuests ships a built-in quest line: three chapters that walk a world from its first stone
